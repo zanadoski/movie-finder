@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movie Finder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <h1 class="header__title">Movie Finder</h1>
+    <p class="header__subtitle" id="subtitle">Showing results for "cool"</p>
+  </header>
+
+  <!-- Main content -->
+  <main class="main">
+
+    <!-- Search bar -->
+    <div class="search">
+      <input
+        type="text"
+        id="search-input"
+        class="search__input"
+        placeholder="Search for a movie..."
+      />
+      <button id="search-button" class="search__button">Search</button>
+    </div>
+
+    <!-- Sorting filter -->
+    <div class="controls">
+      <label for="sort" class="controls__label">Sort by:</label>
+      <select id="sort" class="controls__select">
+        <option value="title-asc">Title (A – Z)</option>
+        <option value="title-desc">Title (Z – A)</option>
+        <option value="year-desc">Year (Newest first)</option>
+        <option value="year-asc">Year (Oldest first)</option>
+      </select>
+    </div>
+
+    <!-- Movies get inserted here by JavaScript -->
+    <section id="movie-grid" class="movie-grid"></section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Built with the OMDb API &middot; FES Project &copy; 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
